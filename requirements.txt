@@ -1,0 +1,3 @@
+# Core tool uses the Python 3.10+ standard library only — no runtime deps.
+# Development / testing:
+pytest>=7.0
