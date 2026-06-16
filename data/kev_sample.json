@@ -1,0 +1,22 @@
+{
+  "title": "CISA Catalog of Known Exploited Vulnerabilities (bundled demo subset)",
+  "catalogVersion": "2025.06.01",
+  "dateReleased": "2025-06-01T00:00:00.000Z",
+  "note": "Offline demo snapshot. Run with --fetch-kev to pull the live full catalog from CISA.",
+  "count": 13,
+  "vulnerabilities": [
+    {"cveID": "CVE-2021-44228", "vendorProject": "Apache", "product": "Log4j2", "vulnerabilityName": "Log4Shell RCE", "dateAdded": "2021-12-10"},
+    {"cveID": "CVE-2022-22965", "vendorProject": "VMware/Spring", "product": "Spring Framework", "vulnerabilityName": "Spring4Shell RCE", "dateAdded": "2022-04-04"},
+    {"cveID": "CVE-2020-1472", "vendorProject": "Microsoft", "product": "Netlogon", "vulnerabilityName": "Zerologon EoP", "dateAdded": "2021-11-03"},
+    {"cveID": "CVE-2019-0708", "vendorProject": "Microsoft", "product": "RDP", "vulnerabilityName": "BlueKeep RCE", "dateAdded": "2021-11-03"},
+    {"cveID": "CVE-2021-26855", "vendorProject": "Microsoft", "product": "Exchange Server", "vulnerabilityName": "ProxyLogon SSRF", "dateAdded": "2021-11-03"},
+    {"cveID": "CVE-2023-23397", "vendorProject": "Microsoft", "product": "Outlook", "vulnerabilityName": "Outlook EoP", "dateAdded": "2023-03-14"},
+    {"cveID": "CVE-2023-34362", "vendorProject": "Progress", "product": "MOVEit Transfer", "vulnerabilityName": "MOVEit SQL Injection", "dateAdded": "2023-06-02"},
+    {"cveID": "CVE-2017-0144", "vendorProject": "Microsoft", "product": "SMBv1", "vulnerabilityName": "EternalBlue RCE", "dateAdded": "2022-03-25"},
+    {"cveID": "CVE-2021-3156", "vendorProject": "Sudo", "product": "Sudo", "vulnerabilityName": "Baron Samedit Heap Overflow", "dateAdded": "2022-04-11"},
+    {"cveID": "CVE-2014-0160", "vendorProject": "OpenSSL", "product": "OpenSSL", "vulnerabilityName": "Heartbleed Information Disclosure", "dateAdded": "2022-05-04"},
+    {"cveID": "CVE-2021-34527", "vendorProject": "Microsoft", "product": "Print Spooler", "vulnerabilityName": "PrintNightmare RCE", "dateAdded": "2021-11-03"},
+    {"cveID": "CVE-2019-11510", "vendorProject": "Ivanti", "product": "Pulse Connect Secure", "vulnerabilityName": "Arbitrary File Read", "dateAdded": "2021-11-03"},
+    {"cveID": "CVE-2017-5638", "vendorProject": "Apache", "product": "Struts", "vulnerabilityName": "Struts Jakarta RCE", "dateAdded": "2021-11-03"}
+  ]
+}
